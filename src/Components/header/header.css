@@ -1,0 +1,49 @@
+.header{
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 1000;
+}
+
+.nav,
+.nav-list,
+.nav-button {
+    display: flex;
+}
+
+.nav{
+    background-color: var(--body-color);
+    border-radius: 3rem;
+    max-width: 1536px;
+    padding-inline: 4.5rem;
+    height: 3.75rem;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 16px hsla(var(--hue), 90%, 8%, 0.1);
+}
+.nav-list {
+    column-gap: 2.25rem;
+}
+.nav-link,
+.nav-toggle,
+.nav-close {
+    color: var(--title-color);
+}
+
+.nav-link {
+    text-transform: capitalize;
+    color: color 0.3s;
+}
+.nav-link:hover,
+ .active{
+    color: var(--first-color);
+}
+
+.nav-link-button{
+    display: none;
+}
+
+.nav-toggle,
+.nav-close {
+    font-size: 1.5rem;
+    display: none;
+}
